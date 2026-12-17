@@ -16,11 +16,28 @@
 
 ### 🚀 Projetos em destaque
 
+#### Sistema de Produtos: uma API e dois clientes
+
+Três repositórios que funcionam juntos: a API em Java é o back-end, e os clientes web e desktop consomem o mesmo contrato. Um teste de contrato no CI sobe a API real e roda o cliente desktop contra ela.
+
+```text
+            API REST (Java · Spring Boot)
+              ▲                      ▲
+   painel web (JS puro)      app desktop (Python · Tkinter)
+```
+
+| Projeto | Papel no sistema | Stack |
+|---|---|---|
+| [**API REST de Produtos**](https://github.com/romanosam/Projeto-API-para-Java) | Back-end: CRUD em camadas, validação, erros RFC 9457, Swagger, testes, Docker e CI/CD | Java 21 · Spring Boot 3.5 · JPA · H2 / PostgreSQL · JUnit 5 · Docker |
+| [**Produtos Web**](https://github.com/romanosam/produtos-web) | Cliente web: painel responsivo com modo demonstração offline, publicável no GitHub Pages | HTML5 · CSS3 · JavaScript · Node test runner |
+| [**Gerenciador de Produtos**](https://github.com/romanosam/Gerenciador-de-Produtos-GUI-DB-) | Cliente desktop: funciona com SQLite local ou com a API (padrão Adapter) | Python · Tkinter · SQLite · unittest |
+
+#### Outros projetos
+
 | Projeto | Descrição | Stack |
 |---|---|---|
-| [**API REST de Produtos**](https://github.com/romanosam/Projeto-API-para-Java) | CRUD completo de produtos (`/api/produtos`) com arquitetura em camadas: controller, service, repository e DTO, validação de dados e tratamento de exceções. Coleção do Postman inclusa. | Java 21 · Spring Boot 3.5 · Spring Data JPA · Bean Validation · H2 / PostgreSQL · Maven · Lombok |
-| [**Gerenciador de Produtos (GUI + DB)**](https://github.com/romanosam/Gerenciador-de-Produtos-GUI-DB-) | Aplicação desktop para cadastrar, listar, editar e excluir produtos, com camada de acesso a dados separada da interface. | Python · Tkinter · SQLite · PostgreSQL (opcional) |
 | [**Landing Page de Restaurante**](https://github.com/romanosam/Landing-page) | Landing page responsiva com design limpo e animações suaves. | HTML5 · CSS3 · JavaScript |
+| [**Loot System Pro**](https://github.com/romanosam/exercicios-estacio) | Inventário de RPG no terminal com lista encadeada, limite de peso, persistência em arquivo e teste automatizado. | C · GCC · Shell |
 
 ### 🛠️ Tecnologias
 
@@ -36,6 +53,9 @@
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
   <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger"/>
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
 </p>
 
